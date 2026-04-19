@@ -1,6 +1,36 @@
 # 💫 About Me:
-## 👨‍💻 About Me<br><br><p><br>  <img src="https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20TailwindCSS%20%7C%20JavaScript%20%7C%20React-blue" /><br>  <img src="https://img.shields.io/badge/Backend-Node.js%20%7C%20Express.js-green" /><br>  <img src="https://img.shields.io/badge/Database-MySQL%20%7C%20MongoDB%20%7C%20PostgreSQL-orange" /><br></p><br><br><p><br>  <img src="https://img.shields.io/badge/Languages-C%2B%2B%20%7C%20Java%20%7C%20Python-red" /><br>  <img src="https://img.shields.io/badge/AI-ML%20%7C%20Research%20in%20CAD-purple" /><br></p><br><br>---<br><br>I am a **Full-Stack Developer** and **AI Engineer**, currently working on **AI research in CAD (Computer-Aided Design)**.  <br>I build scalable web applications and explore intelligent systems to solve real-world problems.<br><br>---<br><br>🧠 **Areas of Interest**<br><br>- 🧱 Full-Stack Development  <br>- 🤖 Artificial Intelligence & Machine Learning  <br>- 🎯 Problem Solving & Algorithms  <br><br>---<br><br>🚀 **Current Work**<br><br>- AI research focused on **CAD systems**  <br>- Developing modern full-stack applications using **MERN stack**  <br><br>---<br><br>🌱 **Currently Learning**<br><br>- Advanced AI/ML concepts & real-world applications  <br>- System design & scalable architectures  <br><br>---<br><br>🤝 **Open to**<br><br>- Collaboration on **AI/ML** and **Full-Stack** projects  <br>- Research and innovative product development  <br><br>---<br><br>⚡ **Fun Fact**<br><br>I merge software engineering with AI to build intelligent, impactful solutions 🚀
+<h2 align="center">Md Shahriar Rahman Shihab</h2>
 
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=00F7FF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;AI+Engineer;Building+Smart+Systems+%F0%9F%9A%80" />
+</p>
+
+---
+
+I am a **Full-Stack Developer** and **AI Engineer**, currently working on **AI research in CAD**.  
+I build scalable applications and intelligent systems to solve real-world problems.
+
+---
+
+🧠 **Interests**
+- Full-Stack Development  
+- AI & Machine Learning  
+- Problem Solving & Algorithms  
+
+🚀 **Current Focus**
+- AI research in **CAD systems**  
+- Developing modern web applications (**MERN stack**)  
+
+🌱 **Learning**
+- Advanced AI/ML  
+- System Design  
+
+🤝 **Open to**
+- Collaboration on **AI/ML** & **Full-Stack** projects  
+
+---
+
+⚡ *Turning ideas into intelligent systems.*
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/profile.php?id=61586470201280) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shihabshahriar21821@gmail.com) 
